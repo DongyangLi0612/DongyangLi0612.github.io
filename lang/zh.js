@@ -54,6 +54,12 @@ const zhPublicationsPageData = {
       writers: ["<strong>[ACL 2022, CCF-A]   </strong>",],
     },
     {
+      title: `TrajEdit: Trajectory-Level Model Editing for Persistent Jailbreak Backdoors`,
+      abstract: `Jinguo Li, Bizhi Gao, <strong>Dongyang Li<sup>✉</sup></strong>, Jiahua Liu`,
+      download: "https://scholar.google.com/citations?user=YKgKz5gAAAAJ&hl=zh-CN",
+      writers: ["<strong>[ICLR 2027, CCF-A]   </strong>",],
+    },
+    {
       title: `DCTR: Dual-Constraint Subgraph Optimization for Knowledge Graph-based Retrieval-Augmented Generation`,
       abstract: `Yukun Cao, Zirui Xu, <strong>Dongyang Li<sup>✉</sup> </strong>, Zhihao Guo, Luobin Huang, Lisheng Wang`,
       download: "https://ojs.aaai.org/index.php/AAAI/article/view/40265",
